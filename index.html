@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cleide Santos · Psicanalista cristã</title>
+<meta name="claude:search" content="Site de consultório de Cleide Santos, psicanalista cristã, em verde claro com contraste em verde escuro. Explica o que é a análise, para quem serve, como funcionam as sessões, formação, valores, sigilo e dúvidas frequentes. Primeira conversa gratuita. Botões levam ao WhatsApp para agendar consulta.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --dark:#1B3A2A; --dark-2:#2F5E45;
+  --bg:linear-gradient(180deg,#F0F8EC 0%,#E3F1DD 55%,#EAF5E5 100%); --panel:#D3E8CC; --panel-bg:linear-gradient(180deg,#D9ECD3,#CBE3C3); --text:#16291E; --head:#1B3A2A; --rule:#A9C9A1;
+  --band:linear-gradient(160deg,#C4E0BB 0%,#D8EBD2 100%); --band-text:#1B3A2A; --btn:#1B3A2A; --btn-text:#fff;
+  --btn-band:#1B3A2A; --btn-band-text:#fff; --fill:#FFF3B8;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px); color-scheme:light;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:"Young Serif",Georgia,"Times New Roman",serif;font-weight:400;color:var(--head);line-height:1.15;margin:0}
+p{margin:0 0 1em;max-width:62ch} a{color:inherit}
+:focus-visible{outline:3px solid var(--dark-2);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h2{font-size:clamp(1.7rem,3.4vw,2.4rem)}
+section{padding:76px 0}
+.two{display:grid;grid-template-columns:1fr 1.6fr;gap:56px}
+.btn{display:inline-block;background:var(--btn);color:var(--btn-text);font-weight:600;text-decoration:none;padding:15px 26px;border-radius:4px;border:2px solid var(--btn);transition:background .15s,color .15s}
+.btn:hover{background:transparent;color:var(--head)}
+.fill{background:var(--fill);padding:0 4px;border-radius:2px}
+
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:18px;padding-bottom:18px}
+header.top strong{font-family:"Young Serif",Georgia,serif;font-weight:400;font-size:1.2rem;color:var(--head)}
+header.top nav{display:flex;gap:22px;margin-left:auto}
+header.top nav a{text-decoration:none;font-weight:500}
+header.top nav a:hover{text-decoration:underline}
+header.top .btn{padding:10px 18px;font-size:.95rem}
+
+.hero .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;padding-top:56px;padding-bottom:84px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,5.2vw,3.8rem);max-width:15ch}
+.hero p.lead{margin:24px 0 32px;font-size:1.2rem;max-width:46ch}
+.facts{background:var(--panel-bg);color:var(--text);border:2px solid var(--head);padding:30px 30px 34px;border-radius:4px}
+.facts h2{color:var(--head);font-size:1.3rem;margin-bottom:14px}
+.facts dl{margin:0}
+.facts dl div{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--rule)}
+.facts dt{font-weight:600}.facts dd{margin:0}
+.hero .photo{max-width:440px;justify-self:end}
+.facts{grid-column:1/-1}
+.facts dl{display:grid;grid-template-columns:repeat(3,1fr);column-gap:32px}
+.facts dl div{grid-template-columns:1fr;gap:2px}
+.verse{margin:22px 0 0;font-family:"Young Serif",Georgia,serif;font-size:1.1rem;line-height:1.4}
+.verse cite{display:block;font:400 .9rem "Hanken Grotesk",sans-serif;font-style:normal;margin-top:6px}
+
+.panel{background:var(--panel-bg)}
+.lists{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:36px}
+.lists h3{font-size:1.25rem;margin-bottom:12px}
+.lists ul{margin:0;padding:0;list-style:none}
+.lists li{padding:11px 0;border-top:1px solid var(--rule)}
+.lists li:last-child{border-bottom:1px solid var(--rule)}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:16px;padding:22px 0;border-top:1px solid var(--rule)}
+.steps li:last-child{border-bottom:1px solid var(--rule)}
+.steps li::before{content:counter(s);font-family:"Young Serif",Georgia,serif;font-size:1.6rem;color:var(--head);line-height:1}
+.steps h3{font-size:1.2rem;margin-bottom:4px}.steps p{margin:0}
+dl.info{margin:0}
+dl.info div{display:grid;grid-template-columns:190px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--rule)}
+dl.info div:last-child{border-bottom:1px solid var(--rule)}
+dl.info dt{font-weight:600;color:var(--head)}dl.info dd{margin:0}
+
+.band{background:var(--band);color:var(--band-text)}
+.band h2,.band h3{color:var(--band-text)}
+.tripe{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:36px;border-top:1px solid var(--dark-2)}
+.tripe div{padding:24px 24px 8px 0}
+.tripe div+div{padding-left:24px;border-left:1px solid var(--dark-2)}
+.tripe h3{font-size:1.15rem;margin-bottom:8px}
+.band .note{margin-top:28px;font-size:.98rem;max-width:70ch}
+
+details{border-top:1px solid var(--rule)}details:last-of-type{border-bottom:1px solid var(--rule)}
+summary{cursor:pointer;padding:18px 0;font-weight:600;color:var(--head);list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.4rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{padding-bottom:6px}
+
+.urgent{background:var(--panel);border-left:6px solid var(--dark-2);padding:22px 26px;margin-top:40px;max-width:760px}
+.urgent p{margin:0}
+.cta h2{max-width:20ch}.cta p{margin:20px 0 28px}
+.band .btn{background:var(--btn-band);color:var(--btn-band-text);border-color:var(--btn-band)}
+.band .btn:hover{background:transparent;color:var(--band-text)}
+footer{background:var(--band);color:var(--band-text);border-top:1px solid var(--dark-2);padding:24px 0 34px;font-size:.92rem}
+footer p{max-width:80ch;margin:0 0 .6em}
+
+.photo-row{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:56px;align-items:center}
+.photo{aspect-ratio:1/1;width:100%;border:2px dashed var(--head);border-radius:4px;display:flex;align-items:center;justify-content:center;text-align:center;background:var(--panel-bg);color:var(--head);font-weight:600;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.mini{font-size:.95rem;margin:14px 0 0}
+.sticky{display:none;position:fixed;left:0;right:0;bottom:0;z-index:10;padding:14px 16px calc(12px + env(safe-area-inset-bottom,0px));background:linear-gradient(180deg,rgba(227,241,221,0),#E3F1DD 35%)}
+.sticky .btn{display:block;text-align:center;width:100%}
+@media (max-width:820px){
+  .hero .photo{justify-self:start;max-width:340px} .facts dl{grid-template-columns:1fr 1fr;column-gap:20px}
+  .sticky{display:block} body{padding-bottom:84px} .photo-row{grid-template-columns:1fr;gap:28px} .photo{max-width:420px}
+  header.top nav{display:none} header.top .wrap{justify-content:space-between}
+  .hero .wrap,.two,.lists,.tripe{grid-template-columns:1fr;gap:32px}
+  .hero .wrap{padding-top:36px;padding-bottom:56px}
+  section{padding:56px 0}
+  .tripe div+div{padding-left:0;border-left:0;border-top:1px solid var(--dark-2)}
+  dl.info div{grid-template-columns:1fr;gap:2px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <strong>Cleide Santos</strong>
+  <nav aria-label="Seções"><a href="#analise">A análise</a><a href="#escopo">Escopo</a><a href="#atendimento">Atendimento</a><a href="#formacao">Formação</a><a href="#duvidas">Dúvidas</a></nav>
+  <a class="btn" href="https://wa.me/5561999999999?text=Ol%C3%A1%2C%20Cleide!%20Gostaria%20de%20agendar%20a%20primeira%20conversa%20gratuita.%0A%0AMelhor%20per%C3%ADodo%3A%20(manh%C3%A3%2C%20tarde%20ou%20noite)" target="_blank" rel="noopener">Agendar no WhatsApp</a>
+</div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+  <div>
+    <h1>Psicanálise para quem precisa ser ouvido com cuidado.</h1>
+    <p class="lead">Sou Cleide Santos, psicanalista cristã e atendo online. Acompanho adultos que querem entender o que sentem e por que repetem certos caminhos, com escuta que respeita a fé de cada pessoa.</p>
+    <a class="btn" href="https://wa.me/5561999999999?text=Ol%C3%A1%2C%20Cleide!%20Gostaria%20de%20agendar%20a%20primeira%20conversa%20gratuita.%0A%0AMelhor%20per%C3%ADodo%3A%20(manh%C3%A3%2C%20tarde%20ou%20noite)" target="_blank" rel="noopener">Agendar primeira conversa gratuita</a>
+    <p class="mini">Sem compromisso. Atendo <span class="fill">[segunda a sexta, das 8h às 20h]</span>.</p>
+  </div>
+  <div class="photo" role="img" aria-label="Espaço reservado para a foto de Cleide Santos"><span>Foto da Cleide<br>1080 × 1080 px</span></div>
+  <aside class="facts" aria-label="Resumo do atendimento">
+    <h2>Resumo do atendimento</h2>
+    <dl>
+      <div><dt>Público</dt><dd>Adultos</dd></div>
+      <div><dt>Formato</dt><dd>Online, por videochamada</dd></div>
+      <div><dt>Sessão</dt><dd>50 minutos</dd></div>
+      <div><dt>Valor</dt><dd>R$ <span class="fill">[valor]</span> por sessão</dd></div>
+      <div><dt>1ª conversa</dt><dd>Gratuita</dd></div>
+      <div><dt>Horários</dt><dd><span class="fill">Seg a sex, 8h às 20h</span></dd></div>
+    </dl>
+    <p class="verse">“Perto está o Senhor dos que têm o coração quebrantado.”<cite>Salmos 34:18</cite></p>
+  </aside>
+</div></div>
+
+<section id="analise" class="panel"><div class="wrap two">
+  <h2>O que é a psicanálise</h2>
+  <div>
+    <p>A psicanálise é um método de escuta criado por Sigmund Freud. Ela parte da ideia de que boa parte do que sentimos e fazemos tem causas que não percebemos, e que falar livremente, sem censura, é o caminho para reconhecê-las.</p>
+    <p>Não há testes nem receitas prontas. Você fala o que vier à mente, eu escuto, aponto o que se repete e faço perguntas. Aos poucos, o sintoma deixa de ser um mistério e passa a ter sentido na sua história.</p>
+    <p><strong>E a fé?</strong> Sou cristã e isso faz parte de quem eu sou, mas a análise não é aconselhamento religioso nem discipulado. Você pode falar de Deus, da igreja e da culpa que carrega, ou não falar. O trabalho segue o seu ritmo e as suas convicções, sem que eu imponha uma direção.</p>
+  </div>
+</div></section>
+
+<section id="escopo"><div class="wrap">
+  <h2>O que posso acompanhar e o que não cabe à análise</h2>
+  <div class="lists">
+    <div>
+      <h3>Posso acompanhar</h3>
+      <ul>
+        <li>Ansiedade, angústia e sensação de vazio</li>
+        <li>Luto e perdas difíceis de elaborar</li>
+        <li>Conflitos no casamento, na família e no trabalho</li>
+        <li>Culpa excessiva e autocobrança</li>
+        <li>Padrões que se repetem nos relacionamentos</li>
+        <li>Mudanças de fase: filhos, carreira, separação, aposentadoria</li>
+        <li>Dúvidas sobre sentido e vocação, inclusive de fé</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Não substitui</h3>
+      <ul>
+        <li>Acompanhamento psiquiátrico e uso de medicação, quando indicados</li>
+        <li>Atendimento de urgência ou risco de vida</li>
+        <li>Laudos, perícias e avaliações psicológicas</li>
+        <li>Atendimento de crianças e adolescentes</li>
+      </ul>
+      <p style="margin-top:16px">Quando percebo que o caso pede outro profissional, converso com você e indico o encaminhamento.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="panel"><div class="wrap two">
+  <h2>Como funciona na prática</h2>
+  <ol class="steps">
+    <li><div><h3>Você envia uma mensagem</h3><p>Pelo botão do WhatsApp. Respondo com os horários livres e combinamos o primeiro encontro.</p></div></li>
+    <li><div><h3>Primeira conversa gratuita</h3><p>Um encontro de <span class="fill">[20 minutos]</span>, sem custo e sem compromisso, para você contar o que o trouxe até aqui, tirar dúvidas e conhecer meu jeito de trabalhar. Só seguimos se fizer sentido para os dois.</p></div></li>
+    <li><div><h3>Sessões regulares</h3><p>Dia e horário fixos, uma ou duas vezes por semana. A regularidade é o que dá consistência ao processo.</p></div></li>
+    <li><div><h3>Encerramento combinado</h3><p>A análise não tem prazo fixo. Quando você sente que o que o trouxe foi trabalhado, encerramos juntos, sem pressa.</p></div></li>
+  </ol>
+</div></section>
+
+<section id="atendimento"><div class="wrap two">
+  <h2>Informações do atendimento</h2>
+  <dl class="info">
+    <div><dt>Duração</dt><dd>50 minutos por sessão</dd></div>
+    <div><dt>Frequência</dt><dd>Uma a duas vezes por semana, definida no início</dd></div>
+    <div><dt>Formato</dt><dd>Online, por videochamada</dd></div>
+    <div><dt>Primeira conversa</dt><dd>Gratuita, sem compromisso, por videochamada</dd></div>
+    <div><dt>Valor da sessão</dt><dd>R$ <span class="fill">[valor]</span> por sessão de 50 minutos</dd></div>
+    <div><dt>Horários</dt><dd><span class="fill">[Segunda a sexta, das 8h às 20h]</span></dd></div>
+    <div><dt>Pagamento</dt><dd>Mensal, referente às sessões do mês, por Pix ou transferência. Emito recibo para reembolso em planos que ofereçam</dd></div>
+    <div><dt>Faltas e remarcações</dt><dd>Avise com 24 horas de antecedência para remarcar sem cobrança</dd></div>
+    <div><dt>Sigilo</dt><dd>Tudo o que é dito nas sessões fica entre nós. Não divulgo nomes, relatos nem depoimentos de pacientes</dd></div>
+  </dl>
+</div></section>
+
+<section id="formacao" class="band"><div class="wrap">
+  <h2>Formação e experiência</h2>
+  <p style="margin-top:16px">A psicanálise não é uma profissão regulamentada no Brasil. Por isso, vale saber como cada analista se formou. A formação reconhecida pelas instituições de psicanálise se apoia em três pontos:</p>
+  <div class="tripe">
+    <div><h3>Estudo teórico</h3><p>Curso de formação em psicanálise em <span class="fill" style="color:#16291E">[nome da instituição, ano de conclusão]</span>.</p></div>
+    <div><h3>Análise pessoal</h3><p>Análise própria, em curso ou concluída, com <span class="fill" style="color:#16291E">[tempo de análise]</span>. É o que prepara o analista para escutar.</p></div>
+    <div><h3>Supervisão clínica</h3><p>Acompanhamento dos casos com analista supervisor, de forma contínua, com <span class="fill" style="color:#16291E">[supervisor ou grupo]</span>.</p></div>
+  </div>
+  <p class="note"><strong>Experiência clínica:</strong> <span class="fill" style="color:#16291E">[X anos de consultório]</span>, atendendo adultos <span class="fill" style="color:#16291E">[incluir áreas, grupos de estudo, congressos, cursos]</span>. Graduação em <span class="fill" style="color:#16291E">[curso e instituição]</span>.</p>
+</div></section>
+
+<section id="duvidas"><div class="wrap two">
+  <h2>Perguntas frequentes</h2>
+  <div>
+    <details><summary>A primeira conversa é mesmo gratuita?</summary><p>Sim. É um encontro sem custo e sem compromisso para você me conhecer e tirar dúvidas. Se decidirmos seguir, combinamos dia, horário e valor das sessões.</p></details>
+    <details><summary>Preciso ter fé para fazer análise com você?</summary><p>Não. Atendo pessoas de qualquer crença e também quem não tem religião. A fé só entra nas sessões se você quiser falar dela.</p></details>
+    <details><summary>Quanto tempo dura uma análise?</summary><p>Não há prazo fixo. Cada processo tem o seu tempo. Algumas pessoas ficam meses, outras anos. Avaliamos juntos ao longo do caminho.</p></details>
+    <details><summary>Como funciona o atendimento online?</summary><p>Por videochamada, no dia e horário combinados. Você precisa de um lugar reservado, sem interrupções, e de conexão estável. A escuta e o sigilo são os mesmos de um atendimento em consultório.</p></details>
+    <details><summary>Psicanalista e psicólogo são a mesma coisa?</summary><p>Não. Psicologia é profissão regulamentada, com registro em conselho. Psicanálise é um método com formação própria. Atuo como psicanalista, e não como psicóloga.</p></details>
+    <details><summary>Você receita medicação?</summary><p>Não. Se houver necessidade, encaminho para um psiquiatra e o trabalho de análise pode seguir em paralelo.</p></details>
+    <details><summary>E se eu não souber o que falar?</summary><p>Isso é comum. Comece pelo que está incomodando hoje. O resto aparece durante as sessões.</p></details>
+    <div class="urgent"><p><strong>Em crise agora?</strong> Este site não é serviço de urgência. Ligue para o CVV no 188, gratuito e 24 horas, ou para o SAMU no 192.</p></div>
+  </div>
+</div></section>
+
+<section class="band cta"><div class="wrap">
+  <h2>Quando você sentir que é hora de falar, é só chamar.</h2>
+  <p>A primeira conversa é gratuita e não obriga a nada. Escreva e eu respondo assim que possível.</p>
+  <a class="btn" href="https://wa.me/5561999999999?text=Ol%C3%A1%2C%20Cleide!%20Gostaria%20de%20agendar%20a%20primeira%20conversa%20gratuita.%0A%0AMelhor%20per%C3%ADodo%3A%20(manh%C3%A3%2C%20tarde%20ou%20noite)" target="_blank" rel="noopener">Agendar primeira conversa gratuita</a>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p>Cleide Santos, psicanalista. Atendimento online.</p>
+  <p>Este site tem caráter informativo. A psicanálise não garante resultados nem prazos e não substitui atendimento médico ou psiquiátrico.</p>
+</div></footer>
+<div class="sticky"><a class="btn" href="https://wa.me/5561999999999?text=Ol%C3%A1%2C%20Cleide!%20Gostaria%20de%20agendar%20a%20primeira%20conversa%20gratuita.%0A%0AMelhor%20per%C3%ADodo%3A%20(manh%C3%A3%2C%20tarde%20ou%20noite)" target="_blank" rel="noopener">Agendar primeira conversa gratuita</a></div>
+</body>
+</html>
